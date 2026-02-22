@@ -41,6 +41,12 @@ python main.py stats                   # Show training progress
 pytest tests/                          # Run test suite
 ```
 
+## Documentation Rules
+- **Every action must be documented** — all changes, decisions, and rationale should be recorded
+- **Documentation and plan files must be < 500 lines** to keep context manageable
+- When a file exceeds 500 lines, split it into multiple files with the original containing links to the subsection files
+- **All plans must be saved in `.claude/plans/`** in the project folder, with meaningful names that reflect the plan's purpose (e.g., `ai_chess_learner_plan.md`, not `plan1.md`)
+
 ## Conventions
 - All evaluations are in **centipawns** from the side-to-move's perspective
 - Neural network outputs are in **[-1, 1]** (tanh), scaled to centipawns when blended
